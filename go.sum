@@ -1,6 +1,6 @@
-codeberg.org/uhppoted/uhppoted-core v0.9.2-0.20261207211428-8779528ac1d2 h1:NMMu2QqtPbgmgQWJ+YyA6+TtHKf2ARa5fXANT2G473A=
-codeberg.org/uhppoted/uhppoted-core v0.9.2-0.20261207211428-8779528ac1d2/go.mod h1:EVFvPdCbbCe6svMwMNBYO8SuA/MxGfWo4blhZIJICZc=
-codeberg.org/uhppoted/uhppoted-lib v0.9.2-0.20261208174921-c3a725daf53b h1:zqvGmW2hG3A7tsp7BYJnJxiBNAfGyzSsHVbZDAP2ydQ=
-codeberg.org/uhppoted/uhppoted-lib v0.9.2-0.20261208174921-c3a725daf53b/go.mod h1:6tFVWlS4i/3vFqs8vLLtuGgPs07Kdy9U5kAWqd6V5DE=
-golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
-golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+codeberg.org/uhppoted/uhppoted-core v0.9.2-0.20261222191953-0d06096aa6bc h1:cVgRxUFOVK3cEgYYQfBMUsogX0Ctn6h/1TTBXO80OEg=
+codeberg.org/uhppoted/uhppoted-core v0.9.2-0.20261222191953-0d06096aa6bc/go.mod h1:QKdRPwxehWwpfcDu0hcnCzaSRKyt13SL2ix1rPHw0H4=
+codeberg.org/uhppoted/uhppoted-lib v0.9.2-0.20261224105035-b87a000b4cb6 h1:2wh+jTtU6ixYOPMUuCQsKnKjVauM0+JBLzXs0m02KGg=
+codeberg.org/uhppoted/uhppoted-lib v0.9.2-0.20261224105035-b87a000b4cb6/go.mod h1:Gt1Ob9XKNTLx7bH1DcdHUMkicZAzb/S/ntEyKmQfrkE=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
